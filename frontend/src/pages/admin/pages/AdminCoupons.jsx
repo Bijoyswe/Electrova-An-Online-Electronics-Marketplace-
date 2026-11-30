@@ -567,7 +567,7 @@ export default function AdminCoupons() {
             Coupons
           </h1>
           <p className="text-sm text-gray-500">
-            Manage discount codes for Splash Electronics
+            Manage discount codes for Electrova
           </p>
         </div>
 

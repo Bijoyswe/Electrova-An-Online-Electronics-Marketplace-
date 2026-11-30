@@ -382,7 +382,7 @@ exports.initSslCommerz = async (req, res) => {
       ship_postcode: validation.shippingAddress.postalCode || "1000",
       ship_country: "Bangladesh",
       num_of_item: createdOrder.items?.length || 1,
-      product_name: "Splash Electronics Order",
+      product_name: "Electrova Order",
       product_category: "Electronics",
       product_profile: "general",
       value_a: orderNo,

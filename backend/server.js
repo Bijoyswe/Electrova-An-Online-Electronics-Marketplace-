@@ -64,7 +64,7 @@ app.use(express.urlencoded({ extended: false }));
 
 // Home route
 app.get('/', (req, res) => {
-  res.send("Splash Electronics Backend is running.");
+  res.send("Electrova Backend is running.");
 });
 
 // Mount routes

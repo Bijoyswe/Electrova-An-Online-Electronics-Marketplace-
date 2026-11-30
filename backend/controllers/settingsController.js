@@ -16,7 +16,7 @@ exports.getPublicSettings = async (req, res) => {
 
     // Only expose what frontend needs (safe)
     return res.json({
-      storeName: doc.store?.storeName || "Splash Electronics",
+      storeName: doc.store?.storeName || "Electrova",
       logoUrl: doc.store?.logoUrl || "",
       supportEmail: doc.store?.supportEmail || "",
       supportPhone: doc.store?.supportPhone || "",

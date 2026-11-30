@@ -76,7 +76,7 @@ export default function AdminLayout() {
   const location = useLocation();
 
   const initials = useMemo(() => {
-    if (!user?.name) return "SE"; // Splash Electronics fallback
+    if (!user?.name) return "E";
     const parts = user.name.trim().split(" ");
     const first = parts[0]?.[0] || "";
     const second = parts[1]?.[0] || "";

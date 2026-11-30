@@ -205,7 +205,7 @@ export default function AdminOverview() {
               Executive Overview
             </h1>
             <p className="mt-1 text-sm font-medium text-slate-600">
-              Real-time business health snapshot for Splash Electronics
+              Real-time business health snapshot for Electrova
             </p>
           </div>
           <button

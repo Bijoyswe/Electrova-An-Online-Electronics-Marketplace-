@@ -100,7 +100,7 @@ const createPathaoSandboxShipment = async ({ order }) => {
     item_quantity: Array.isArray(order?.items) ? order.items.length : 1,
     item_weight: Number(getEnv("PATHAO_SANDBOX_DEFAULT_WEIGHT_KG", "0.5")),
     amount_to_collect: Number(order?.pricing?.grandTotal || 0),
-    item_description: "Splash Electronics Order",
+    item_description: "Electrova Order",
   };
 
   const url = `${baseUrl.replace(/\/+$/, "")}/aladdin/api/v1/orders`;

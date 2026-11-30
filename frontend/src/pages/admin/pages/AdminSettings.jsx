@@ -31,7 +31,7 @@ export default function AdminSettings() {
   const [lastUpdated, setLastUpdated] = useState(null);
 
   const [form, setForm] = useState({
-    storeName: "Splash Electronics",
+    storeName: "Electrova",
     logoUrl: "",
     supportEmail: "",
     supportPhone: "",

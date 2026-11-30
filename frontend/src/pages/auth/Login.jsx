@@ -140,7 +140,7 @@ export default function Login() {
                 Welcome back
               </p>
               <h1 className="mt-4 text-4xl font-extrabold leading-tight">
-                Sign in to Splash Electronics
+                Sign in to Electrova
               </h1>
               <p className="mt-3 text-white/90">
                 Manage your profile and enjoy a faster checkout experience.
