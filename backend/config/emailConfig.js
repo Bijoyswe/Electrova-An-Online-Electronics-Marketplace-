@@ -38,7 +38,7 @@ const getTransporter = async () => {
 };
 
 const getFromAddress = () =>
-  process.env.SMTP_FROM || '"Splash Electronics" <noreply@splashelectronics.com>';
+  process.env.SMTP_FROM || '"Electrova" <noreply@splashelectronics.com>';
 
 const logPreview = (label, info, extra = {}) => {
   const previewUrl = nodemailer.getTestMessageUrl(info);
@@ -107,7 +107,7 @@ const sendPasswordResetOtpEmail = async (email, otp) => {
   const info = await transporter.sendMail({
     from: getFromAddress(),
     to: email,
-    subject: "Reset your Splash Electronics password",
+    subject: "Reset your Electrova password",
     html: `
       <div style="font-family: Arial, sans-serif; line-height: 1.6;">
         <h2 style="margin:0 0 12px;">Password reset code</h2>
@@ -139,7 +139,7 @@ const sendSignupOtpEmail = async (email, otp, name) => {
   const info = await transporter.sendMail({
     from: getFromAddress(),
     to: email,
-    subject: "Verify your Splash Electronics account",
+    subject: "Verify your Electrova account",
     html: `
       <div style="font-family: Arial, sans-serif; line-height: 1.6;">
         <h2 style="margin:0 0 12px;">Verify your email</h2>

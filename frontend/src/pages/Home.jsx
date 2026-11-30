@@ -140,7 +140,7 @@ export default function Home() {
     setMenuOpen(false);
   };
 
-  const storeName = settings?.storeName || "Splash Electronics";
+  const storeName = settings?.storeName || "Electrova";
   const supportPhone = settings?.supportPhone || "01751160811";
   const supportHours = settings?.supportHours || "9 AM - 8 PM";
   const supportEmail = settings?.supportEmail || "sunjinwoo35@gmail.com";

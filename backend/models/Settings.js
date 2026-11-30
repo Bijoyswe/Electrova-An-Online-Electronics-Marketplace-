@@ -3,7 +3,7 @@ const mongoose = require("mongoose");
 
 const storeSettingsSchema = new mongoose.Schema(
   {
-    storeName: { type: String, default: "Splash Electronics" },
+    storeName: { type: String, default: "Electrova" },
     logoUrl: String,
     supportEmail: String,
     supportPhone: String,

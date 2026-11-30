@@ -157,7 +157,7 @@ export default function SignUp() {
                 {stage === "otp" ? "Verify your email" : "Create your account"}
               </p>
               <h1 className="mt-4 text-4xl font-extrabold leading-tight">
-                {stage === "otp" ? "One step left to get started" : "Join Splash Electronics"}
+                {stage === "otp" ? "One step left to get started" : "Join Electrova"}
               </h1>
               <p className="mt-3 text-white/90">
                 {stage === "otp"
@@ -356,6 +356,7 @@ export default function SignUp() {
                       <input
                         type="text"
                         inputMode="numeric"
+                        autoComplete="one-time-code"
                         placeholder="Enter 6-digit code"
                         value={otp}
                         onChange={(e) => setOtp(e.target.value.replace(/\D/g, "").slice(0, 6))}

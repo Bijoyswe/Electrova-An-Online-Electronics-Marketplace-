@@ -73,12 +73,12 @@ const formatDate = (value) => {
 const getDeliveryPartnerMessage = (shipment) => {
   const mode = String(shipment?.fulfillmentMode || "").toUpperCase();
   if (mode === "OWN_DELIVERY") {
-    return "This order is being delivered directly by Splash Electronics.";
+    return "This order is being delivered directly by Electrova.";
   }
   if (shipment?.courier) {
-    return `This order is being delivered by ${shipment.courier} on behalf of Splash Electronics.`;
+    return `This order is being delivered by ${shipment.courier} on behalf of Electrova.`;
   }
-  return "This order is being delivered by a third-party courier on behalf of Splash Electronics.";
+  return "This order is being delivered by a third-party courier on behalf of Electrova.";
 };
 
 const copyToClipboard = async (value) => {
