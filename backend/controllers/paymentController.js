@@ -365,7 +365,7 @@ exports.initSslCommerz = async (req, res) => {
       cancel_url: cfg.cancelUrl,
       ipn_url: cfg.ipnUrl,
       cus_name: validation.shippingAddress.recipientName || req.user.name || "Customer",
-      cus_email: req.user.email || "customer@splashelectronics.com",
+      cus_email: req.user.email || "customer@example.com",
       cus_add1: validation.shippingAddress.addressLine1 || "N/A",
       cus_add2: validation.shippingAddress.addressLine2 || "",
       cus_city: validation.shippingAddress.district || "",

@@ -38,7 +38,7 @@ const getTransporter = async () => {
 };
 
 const getFromAddress = () =>
-  process.env.SMTP_FROM || '"Electrova" <noreply@splashelectronics.com>';
+  process.env.SMTP_FROM || '"Electrova" <noreply@example.com>';
 
 const logPreview = (label, info, extra = {}) => {
   const previewUrl = nodemailer.getTestMessageUrl(info);

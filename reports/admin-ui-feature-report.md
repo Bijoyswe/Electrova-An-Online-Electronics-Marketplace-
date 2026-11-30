@@ -1,11 +1,11 @@
-# Splash Electronics Admin UI Audit
+# Electrova Admin UI Audit
 
 Generated on: 2026-04-28
-Workspace reviewed: d:\Splash-Electronics
+Workspace reviewed: F:\New folder\Electrova-An-Online-Electronics-Marketplace-
 
 ## Scope
 
-This report documents the current admin-facing UI in the Splash Electronics project, the feature set available on each screen, and the backend or state-management logic that powers those features.
+This report documents the current admin-facing UI in the Electrova project, the feature set available on each screen, and the backend or state-management logic that powers those features.
 
 The review was based on the current code in:
 - frontend/src/pages/admin/pages/*

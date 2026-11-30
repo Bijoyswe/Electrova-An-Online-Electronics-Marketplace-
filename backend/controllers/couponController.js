@@ -61,8 +61,8 @@ const randomCodePart = (length = 6) => {
 
 exports.adminGenerateCouponCode = async (req, res) => {
   try {
-    const baseHint = toCodeSlug(req.query.prefix || req.query.hint || "SPLASH");
-    const prefix = baseHint || "SPLASH";
+    const baseHint = toCodeSlug(req.query.prefix || req.query.hint || "ELECTROVA");
+    const prefix = baseHint || "ELECTROVA";
 
     for (let attempt = 0; attempt < 25; attempt += 1) {
       const code = `${prefix}-${randomCodePart(6)}`;

@@ -164,7 +164,7 @@ export default function AdminLayout() {
                 collapsed ? "text-xs" : "text-lg"
               }`}
             >
-              {collapsed ? "SE" : "Splash Admin"}
+              {collapsed ? "E" : "Electrova Admin"}
             </div>
 
             <button
